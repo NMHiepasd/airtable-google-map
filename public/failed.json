@@ -1,0 +1,7 @@
+[
+  {
+    "supplier_name": "VVC 16 Dương Thị Xuân Qúy",
+    "google_pin": "16 Dương Xuân Quý\n44 Bà Huyện Thanh Quan",
+    "error": "page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL\nCall log:\n\u001b[2m  - navigating to \"16 Dương Xuân Quý\u001b[22m\n\u001b[2m44 Bà Huyện Thanh Quan\", waiting until \"domcontentloaded\"\u001b[22m\n"
+  }
+]
